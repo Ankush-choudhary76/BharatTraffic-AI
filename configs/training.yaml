@@ -1,0 +1,25 @@
+# Training Configuration for BharatTraffic AI
+model: yolo11n.pt
+epochs: 30
+imgsz: 640
+batch: 8
+patience: 10
+seed: 42
+optimizer: auto
+workers: 2
+lr0: 0.01
+lrf: 0.01
+device: auto  # auto | cuda | mps | cpu
+project: results/experiments
+name: yolo11n_idd_finetune
+save_period: 5
+resume: false
+
+augmentation:
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  fliplr: 0.5
+  flipud: 0.0
+  mosaic: 1.0
+  scale: 0.5

@@ -1,0 +1,13 @@
+# Inference Configuration for BharatTraffic AI
+model_path: yolo11n.pt
+device: auto  # auto | cuda | mps | cpu
+conf_threshold: 0.25
+iou_threshold: 0.45
+imgsz: 640
+batch_size: 4
+save_annotated: true
+export_json: true
+export_yolo: true
+privacy_blur: false
+track_video: false
+tracker: bytetrack.yaml

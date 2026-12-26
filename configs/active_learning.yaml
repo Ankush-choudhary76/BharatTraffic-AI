@@ -1,0 +1,10 @@
+# Active Learning Configuration for BharatTraffic AI
+strategy: hybrid  # random | least_confidence | margin | diversity | hybrid
+aggregation: mean  # mean | max | top_k
+top_k: 5
+alpha: 0.7  # weight for uncertainty in hybrid_score = alpha * uncertainty + (1 - alpha) * diversity
+budget: 10
+seed: 42
+empty_prediction_review_ratio: 0.2
+diversity_method: kmeans  # kmeans | farthest_first
+embedding_model: resnet18

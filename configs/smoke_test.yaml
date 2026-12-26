@@ -1,0 +1,12 @@
+# CPU Smoke Test Configuration (for CI and quick local verification)
+model: yolo11n.pt
+epochs: 1
+imgsz: 320
+batch: 2
+patience: 1
+seed: 42
+workers: 0
+device: cpu
+conf_threshold: 0.25
+iou_threshold: 0.45
+sample_limit: 4

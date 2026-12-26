@@ -1,0 +1,38 @@
+# Dataset Configuration for BharatTraffic AI
+dataset_name: idd_indian_traffic
+version: "1.0.0"
+format: yolo  # yolo | coco | idd
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  unlabeled_dir: data/unlabeled
+  annotations_dir: data/annotations
+  samples_dir: data/samples
+
+splits:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  seed: 42
+  group_by_scene: true
+
+validation:
+  clip_boxes: true
+  reject_zero_area: true
+  min_box_area: 4.0
+  check_corrupted_images: true
+  check_duplicates: true
+  perceptual_hash_threshold: 5
+
+classes:
+  - car
+  - bus
+  - truck
+  - motorcycle
+  - bicycle
+  - auto_rickshaw
+  - pedestrian
+  - rider
+  - traffic_sign
+  - traffic_light
